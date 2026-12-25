@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi all, I'm RaymondHall1985 🧠
 
-<!--
-**RaymondHall1985/RaymondHall1985** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database engineer · Currently building side projects
 
-Here are some ideas to get you started:
+> Yo — Self-taught programmer · SQL · Greek & Arabic speaker · coffee brewing 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### These days
+
+- 🧪 Exploring distributed systems
+- 🔨 Building a side project that keeps growing
+- 📚 Learning Go and Ruby
+
+### Away from the keyboard
+
+- Loves board games and drones
+- Trying to keep the plants alive
+
+### A few things about me
+
+- 📍 Based in Cork, Ireland
+- 🗣️ Learning Lithuanian & Romanian
+- 💬 Ask me about clean code
+- 🔭 Currently building a parser for an obscure format
